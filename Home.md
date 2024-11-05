@@ -2,11 +2,15 @@
 ```DM
 // file \_DEFINES\_CONST
 
-/datum/_const
+/datum/const
 
 /// defines a constant value in a safe method (especially for /list)
 #define DEFINE__CONST__(const_name, const_val) /datum/_const/var/const_name = const_val
-#define CONST /datum/_const
+#define CONST(constname) (/datum/const::constname)
+
+
+#define ITEM_ACID_IMMUNE CONST(ITEM_ACID_IMMUNE)
+DEFINE__CONST__(ITEM_ACID_IMMUNE, 1<<0)
 
 DEFINE__CONST__(ITEM_ACID_IMMUNE,	1<<0)
 DEFINE__CONST__(ITEM_FIRE_IMMUNE,	1<<1)
