@@ -10,6 +10,6 @@
     var/obj/O = new()
     O.filters += filter(type="blur")
     var/F = O.filters[1]
-    ("global", tell_type(F))
-    ("datum", call(F, /datum/proc/tell_type)())
+    BENCH_PHASE("global", tell_type(F))
+    BENCH_PHASE("datum", call(F, /datum/proc/tell_type)())
 ```
