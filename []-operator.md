@@ -8,6 +8,9 @@
     if(idx == "obj") return O
     return M
 
+/datum/tester/proc/tellme()
+    world.log << "I am called"
+
 /proc/main()
     var/datum/tester/D = new()
     D["obj"]
