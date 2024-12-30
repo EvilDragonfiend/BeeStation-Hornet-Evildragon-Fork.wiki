@@ -1,0 +1,14 @@
+bit out of the scope, I personally prefer
+``C
+#define SPAN_CLASS(_class, _str) ("<span class='" + #_class + "'>" + _str + "</span>")
+/proc/foo(){
+	SPAN_CLASS(warning notice admin, "This is wrapped.")
+}
+``
+
+?compile
+```
+#define SPAN_CLASS(_class, _str) ("<span class='" + #_class + "'>" + _str + "</span>")
+/proc/main()
+  world.log << SPAN_CLASS(warning notice admin, "This is wrapped.")
+```
