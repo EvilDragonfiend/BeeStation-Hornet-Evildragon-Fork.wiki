@@ -12,3 +12,5 @@ bit out of the scope, I personally prefer
 /proc/main()
   world.log << SPAN_CLASS(warning notice admin, "This is wrapped.")
 ```
+[ss13 anim.txt](https://github.com/user-attachments/files/18272965/ss13.anim.txt)
+[ss13 anim - v2.txt](https://github.com/user-attachments/files/18272966/ss13.anim.-.v2.txt)
